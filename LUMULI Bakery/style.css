@@ -1,0 +1,180 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    background: #fffaf3;
+    color: #39291f;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 8%;
+    background: #fffaf3;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    color: #9b5b35;
+}
+
+nav a {
+    text-decoration: none;
+    color: #39291f;
+    margin-left: 25px;
+    font-size: 15px;
+}
+
+nav a:hover {
+    color: #b87345;
+}
+
+.hero {
+    min-height: 520px;
+    display: flex;
+    align-items: center;
+    padding: 60px 8%;
+    background:
+    linear-gradient(90deg, rgba(35,22,13,.8), rgba(35,22,13,.1)),
+    url('https://images.unsplash.com/photo-1509440159596-0249088772ff?w=1600')
+    center/cover;
+    color: white;
+}
+
+.hero-content {
+    max-width: 550px;
+}
+
+.hero h1 {
+    font-size: 55px;
+    line-height: 1.15;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 14px 28px;
+    background: #b87345;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background: #8e4f2d;
+}
+
+section {
+    padding: 75px 8%;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.section-title h2 {
+    font-size: 35px;
+    margin-bottom: 10px;
+}
+
+
+.products {
+
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 24px;
+}
+
+.product {
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px #00000012;
+    text-align: center;
+    padding-bottom: 10px;
+    
+}
+
+.product img {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.product h3 {
+    margin: 17px 0 8px;
+}
+
+.product p {
+    color: #a56840;
+    margin-bottom: 15px;
+    font-weight: bold;
+}
+
+.product button {
+    padding: 10px 20px;
+    border: none;
+    background: #9b5b35;
+    color: white;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+.about {
+    background: #f3e7d8;
+    text-align: center;
+}
+
+.about p {
+    max-width: 700px;
+    margin: auto;
+    line-height: 1.8;
+}
+
+.contact {
+    text-align: center;
+}
+
+footer {
+    background: #39291f;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+.cart {
+    color: #9b5b35;
+    font-weight: bold;
+}
+
+@media(max-width: 700px) {
+    header {
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    nav a {
+        margin: 0 7px;
+        font-size: 13px;
+    }
+
+    .hero h1 {
+        font-size: 39px;
+    }
+}

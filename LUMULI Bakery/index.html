@@ -1,0 +1,168 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lumuli | Bakery</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <div class="logo"> LUMULI BAKERY</div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#products">Products</a>
+        <a href="#contact">Contact</a>
+        <span class="cart">Cart: <span id="cart">0</span></span>
+    </nav>
+    
+</header>
+
+<div class="hero" id="home">
+    <div class="hero-content">
+        <h1>Freshly Baked Happiness Every Day.</h1>
+        <p>
+            Discover delicious cakes, fresh bread,
+            pastries and sweet treats made with love.
+        </p>
+        <a href="#products" class="btn">Explore Our Bakery</a>
+    </div>
+</div>
+
+<section class="about" id="about">
+    <div class="section-title">
+        <h2>Welcome to LUMULI BAKERY</h2>
+        <p>Where every bite tells a delicious story.</p>
+    </div>
+
+    <p>
+        We believe that happiness comes in freshly baked
+        packages. From delicious birthday cakes to golden
+        pastries and fresh bread, we make every occasion
+        special with quality ingredients and passion.
+    </p>
+    <p>
+        Our bakery is committed to bringing you the finest
+        baked goods, crafted with care and baked to perfection.
+        Whether you're celebrating a special moment or just
+        treating yourself, <b>LUMULI BAKERY</b> is here to make your
+        day a little sweeter.
+    </p>
+   
+    <p>
+        Visit us today and experience the joy of freshly baked
+        happiness. We can't wait to serve you!
+
+    </p>
+    <p>
+        <strong>Location:</strong> We are located in Lumuli, near Seeta along the Misindye–Bukerere Road
+    </p>
+    <p>
+        <a href="#products" class="btn">View Our Products</a>
+    </p>
+</section>
+
+<section id="products">
+    <div class="section-title">
+        <h2>Our Delicious Collection</h2>
+        <p>Fresh from our oven to your table.</p>
+    </div>
+
+    <div class="products">
+
+        <div class="product">
+            <img src="C:\Users\OWEN\OneDrive\Desktop\St.LAWRENCE BAIT\LUMULI Bakery\images\chocolate cake.jpg" alt="Chocolate cake">
+            <h3>Chocolate Cake</h3>
+            <p>UGX 45,000</p>
+            <button onclick="addToCart()">Add to Cart</button>
+        </div>
+
+        <div class="product">
+            <img src="C:\Users\OWEN\OneDrive\Desktop\St.LAWRENCE BAIT\LUMULI Bakery\images\donut.jpg" alt="Doughnuts">
+            <h3>Fresh Doughnuts</h3>
+            <p>UGX 3,000</p>
+            <button onclick="addToCart()">Add to Cart</button>
+        </div>
+
+        <div class="product">
+            <img src="C:\Users\OWEN\OneDrive\Desktop\St.LAWRENCE BAIT\LUMULI Bakery\images\cupcakes.jpg" alt="Cupcakes">
+            <h3>Sweet Cupcakes</h3>
+            <p>UGX 5,000</p>
+            <button onclick="addToCart()">Add to Cart</button>
+        </div>
+
+        <div class="product">
+            
+            <img src="C:\Users\OWEN\OneDrive\Desktop\St.LAWRENCE BAIT\LUMULI Bakery\images\bread.jpg" alt="Fresh bread">
+            <h3>Fresh Bread</h3>
+            <p>UGX 6,000</p>
+            <button onclick="addToCart()">Add to Cart</button>
+        </div>
+        <div class="product">
+            
+            <img src="C:\Users\OWEN\OneDrive\Desktop\St.LAWRENCE BAIT\LUMULI Bakery\images\biscuit.jpg" alt="Biscuit">
+            <h3>Biscuit</h3>
+            <p>UGX 7,000</p>
+            <button onclick="addToCart()">Add to Cart</button>
+        </div>
+        <div class="product">
+            <img src="C:\Users\OWEN\OneDrive\Desktop\St.LAWRENCE BAIT\LUMULI Bakery\images\bun.jpg" alt="Bun">
+            <h3>Bun</h3>
+            <p>UGX 4,000</p>
+            <button onclick="addToCart()">Add to Cart</button>
+        </div>
+        <div class="product">
+            <img src="C:\Users\OWEN\OneDrive\Desktop\St.LAWRENCE BAIT\LUMULI Bakery\images\cake.jpg" alt="Cake">
+            <h3>Cake</h3>
+            <p>UGX 5,000</p>
+            <button onclick="addToCart()">Add to Cart</button>
+        </div>
+        <div class="product">
+            <img src="C:\Users\OWEN\OneDrive\Desktop\St.LAWRENCE BAIT\LUMULI Bakery\images\burger.jpg" alt="Burger">
+            <h3>Burger</h3>
+            <p>UGX 15,000</p>
+            <button onclick="addToCart()">Add to Cart</button>
+        </div>
+
+    </div>
+</section>
+
+<section class="contact" id="contact">
+    <div class="section-title">
+        <h2>Visit Our Bakery</h2>
+        <p>We would love to serve you!</p>
+    </div>
+    <p>For deliveries regarding those of Retail shops, Supermarkets, Wholesale Traders please contact us on <b>+256 747 665 150</b> and you can also Whatsapp on <b>0747665150</b>. <em><b>Lumuli Bakery</b> getting things Easier for You</em></p>
+
+    <p>Email: kolyangaaldrine@gmail.com</p>
+    <p>Phone: +256 747 665 150</p>
+    <br>
+    <a href="https://wa.me/256747665150" class="btn">
+        Contact us on WhatsApp
+    </a><br><br>
+</section>
+
+<footer>
+    <p>&copy; 2026 LUMULI BAKERY. All Rights Reserved.</p>
+    <p>Made with and fresh ingredients.</p>
+    KOLYANGA ALDRINE - BAIT26WUA0709
+</footer>
+
+<script>
+let cartCount = 0;
+
+function addToCart() {
+    cartCount++;
+    document.getElementById("cart").textContent = cartCount;
+    alert("Product added to cart!");
+}
+</script>
+
+</body>
+</html>
